@@ -1,0 +1,6 @@
+# PostgreSQL Query Optimization
+
+## Example
+```sql
+CREATE INDEX idx_users_email ON users(email);
+EXPLAIN ANALYZE SELECT * FROM users WHERE email = 'a@b.com';
